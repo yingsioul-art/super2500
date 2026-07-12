@@ -1,0 +1,282 @@
+{
+  "unit": 15,
+  "topic_zh": "數字",
+  "topic_en": "Numbers",
+  "book": "國中英語超強字彙 Super 2500",
+  "track": { "basic": "曲目 030", "advanced": "曲目 031" },
+  "reference": {
+    "title": "數字與序數",
+    "menu_desc": "課本「一、數字與序數」對照表＋「二、序數用法」5 條規則，點英文可聽發音",
+    "sections": [
+      {
+        "type": "table",
+        "title": "一、數字與序數",
+        "head": ["數字", "英文數字", "序數", "序數縮寫"],
+        "rows": [
+          ["1", "one", "first", "1st"],
+          ["2", "two", "second", "2nd"],
+          ["3", "three", "third", "3rd"],
+          ["4", "four", "fourth", "4th"],
+          ["5", "five", "fifth", "5th"],
+          ["6", "six", "sixth", "6th"],
+          ["7", "seven", "seventh", "7th"],
+          ["8", "eight", "eighth", "8th"],
+          ["9", "nine", "ninth", "9th"],
+          ["10", "ten", "tenth", "10th"],
+          ["11", "eleven", "eleventh", "11th"],
+          ["12", "twelve", "twelfth", "12th"],
+          ["13", "thirteen", "thirteenth", "13th"],
+          ["14", "fourteen", "fourteenth", "14th"],
+          ["15", "fifteen", "fifteenth", "15th"],
+          ["16", "sixteen", "sixteenth", "16th"],
+          ["17", "seventeen", "seventeenth", "17th"],
+          ["18", "eighteen", "eighteenth", "18th"],
+          ["19", "nineteen", "nineteenth", "19th"],
+          ["20", "twenty", "twentieth", "20th"],
+          ["30", "thirty", "thirtieth", "30th"],
+          ["40", "forty", "fortieth", "40th"],
+          ["50", "fifty", "fiftieth", "50th"],
+          ["60", "sixty", "sixtieth", "60th"],
+          ["70", "seventy", "seventieth", "70th"],
+          ["80", "eighty", "eightieth", "80th"],
+          ["90", "ninety", "ninetieth", "90th"],
+          ["0", "zero", "", ""],
+          ["百", "hundred", "", ""],
+          ["千", "thousand", "", ""],
+          ["百萬", "million", "", ""],
+          ["十億", "billion", "", ""]
+        ]
+      },
+      {
+        "type": "notes",
+        "title": "二、序數用法",
+        "items": [
+          "除了 11～13 的序數縮寫仍是 th 外，其餘只要遇到個位數是 1，其序數縮寫為 st。例：1st, 21st, 31st…；個位數是 2，其序數縮寫為 nd。例：2nd, 22nd, 32nd…；個位數是 3，其序數縮寫為 rd。例：3rd, 23rd, 33rd…",
+          "序數常用在日期上。例：January 11th（一月十一日）/ March 23rd（三月二十三日）",
+          "當形容詞用，則放在名詞之前。例：the first time（第一次）",
+          "當副詞用，通常放在句首、句尾或動詞後。例：Let me eat something first.（讓我先吃點東西。）",
+          "當名詞用，前面通常有 the 或所有格。例：Am I the first?（我是第一個嗎？）"
+        ]
+      }
+    ]
+  },
+  "basic": [
+    {
+      "no": 1, "word": "a few", "kk": "[ə ˋfju]",
+      "senses": [
+        { "pos": "adj.", "zh": "少數的；幾個", "en": "Only a few students failed the math exam.", "zh_tr": "只有少數的幾個學生數學考試不及格。" }
+      ]
+    },
+    {
+      "no": 2, "word": "a little", "kk": "[ə ˋlɪtl]",
+      "senses": [
+        { "pos": "adj.", "zh": "一點；一些", "en": "There is only a little money in my pocket.", "zh_tr": "我口袋裡只有一些錢。" }
+      ]
+    },
+    {
+      "no": 3, "word": "a lot", "kk": "[ə ˋlɑt]",
+      "senses": [
+        { "pos": "n.", "zh": "大量；很多（事情）", "en": "The teachers usually have a lot/ lots (of work) to do at the end of the semester.", "zh_tr": "老師們通常在學期末有很多事情要做。" },
+        { "pos": "adj.", "zh": "非常", "en": "He seems to like that waitress a lot.", "zh_tr": "他似乎非常喜歡那位女服務生。" }
+      ],
+      "notes": [ "同義：lots" ]
+    },
+    {
+      "no": 4, "word": "all", "kk": "[ɔl]",
+      "senses": [
+        { "pos": "adj.", "zh": "全部的；所有的", "en": "All children want to get presents on Christmas.", "zh_tr": "全部的小孩想要在聖誕節拿到禮物。" }
+      ]
+    },
+    {
+      "no": 5, "word": "any", "kk": "[ˋɛnɪ]",
+      "senses": [
+        { "pos": "adj.", "zh": "任何的", "en": "If you have any problems, please feel free to ask me.", "zh_tr": "假如你有任何的問題，請儘管問我。" }
+      ]
+    },
+    {
+      "no": 6, "word": "both", "kk": "[boθ]",
+      "senses": [
+        { "pos": "adj.", "zh": "兩者皆是的", "en": "Both her daughters go to senior high school.", "zh_tr": "她的兩個女兒都上高中了。" }
+      ]
+    },
+    {
+      "no": 7, "word": "few", "kk": "[fju]",
+      "senses": [
+        { "pos": "adj.", "zh": "幾乎沒有；很少", "en": "I have few chances to go abroad.", "zh_tr": "我很少有機會出國。" }
+      ],
+      "notes": [ "數量比較：a few（幾個）/ few（很少）" ]
+    },
+    {
+      "no": 8, "word": "less", "kk": "[lɛs]",
+      "senses": [
+        { "pos": "adj.", "zh": "較少的", "en": "If you eat less fast food, you will become healthier.", "zh_tr": "如果你少吃點速食，你將會變得比較健康。" }
+      ]
+    },
+    {
+      "no": 9, "word": "little", "kk": "[ˋlɪtl]",
+      "senses": [
+        { "pos": "adj.", "zh": "很少的", "en": "I have so little time to take a rest.", "zh_tr": "我休息的時間太少了。" }
+      ],
+      "notes": [ "數量比較：a little（一點）/ little（很少）" ]
+    },
+    {
+      "no": 10, "word": "many", "kk": "[ˋmɛnɪ]",
+      "senses": [
+        { "pos": "adj.", "zh": "許多的", "en": "How many people are there in your family?", "zh_tr": "你家有多少人？" }
+      ]
+    },
+    {
+      "no": 11, "word": "more", "kk": "[mor]",
+      "senses": [
+        { "pos": "adj.", "zh": "更多的", "en": "We need more time to finish our dinner.", "zh_tr": "我們需要更多的時間來吃完我們的晚餐。" }
+      ]
+    },
+    {
+      "no": 12, "word": "much", "kk": "[mʌtʃ]",
+      "senses": [
+        { "pos": "adj.", "zh": "大量的", "en": "How much money did you spend on that raincoat yesterday?", "zh_tr": "你昨天花多少錢買那件雨衣？" }
+      ]
+    },
+    {
+      "no": 13, "word": "number", "kk": "[ˋnʌmbɚ]",
+      "senses": [
+        { "pos": "n.", "zh": "數字", "en": "The three-year-old boy can name the numbers from one to ten.", "zh_tr": "這位三歲男孩會從數字一數到十。" }
+      ]
+    },
+    {
+      "no": 14, "word": "several", "kk": "[ˋsɛvərəl]",
+      "senses": [
+        { "pos": "adj.", "zh": "幾個的", "en": "The businessman has been to China several times.", "zh_tr": "這位商人已經去過中國好幾次。" }
+      ]
+    },
+    {
+      "no": 15, "word": "some", "kk": "[sʌm]",
+      "senses": [
+        { "pos": "adj.", "zh": "一些", "en": "She saw some people roller skating in the park yesterday.", "zh_tr": "她昨天看到公園裡有一些人在溜直排輪。" }
+      ],
+      "notes": [ "數量搭配：few / a few / many / several＋可數名詞；little / a little / much＋不可數名詞；a lot of (lots of) / some＋可數／不可數名詞" ]
+    },
+    {
+      "no": 16, "word": "total", "kk": "[ˋtotl]",
+      "senses": [
+        { "pos": "adj.", "zh": "整個的", "en": "What is the total population of Taiwan?", "zh_tr": "臺灣的總人口數是多少？" }
+      ]
+    }
+  ],
+  "advanced": [
+    {
+      "no": 1, "word": "add", "kk": "[æd]",
+      "senses": [
+        { "pos": "v.", "zh": "加總", "en": "Can you help me add all these numbers up with the calculator?", "zh_tr": "可以請你幫我把所有的數字用計算機加總起來嗎？" }
+      ]
+    },
+    {
+      "no": 2, "word": "addition", "kk": "[əˋdɪʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "加法", "en": "We have to learn addition, subtraction, multiplication, and division well.", "zh_tr": "我們必須把加法、減法、乘法和除法學好。" },
+        { "pos": "n.", "zh": "增加的人或物", "en": "They have another addition to their family.", "zh_tr": "他們家裡又添了一個小孩。" }
+      ]
+    },
+    {
+      "no": 3, "word": "divide", "kk": "[dəˋvaɪd]",
+      "senses": [
+        { "pos": "v.", "zh": "除", "en": "Twenty divided by four is five.", "zh_tr": "二十除以四等於五。" },
+        { "pos": "v.", "zh": "分割；分組", "en": "Divide this cake into eight equal parts.", "zh_tr": "把蛋糕分成八等份。" }
+      ]
+    },
+    {
+      "no": 4, "word": "division", "kk": "[dəˋvɪʒən]",
+      "senses": [
+        { "pos": "n.", "zh": "除法", "en": "Fifty divided by five is simple division.", "zh_tr": "五十除以五是一個簡單的除法。" },
+        { "pos": "n.", "zh": "區分；分歧", "en": "The divisions between different classes of society are still obvious.", "zh_tr": "社會不同階級的區分仍然明顯。", "uncertain": true }
+      ]
+    },
+    {
+      "no": 5, "word": "double", "kk": "[ˋdʌbl]",
+      "senses": [
+        { "pos": "v.", "zh": "增加一倍", "en": "You had better double the amount, or it won't be enough.", "zh_tr": "你最好增加一倍的量，不然會不夠。" },
+        { "pos": "n.", "zh": "兩份的量", "en": "Can you give me the sample in double?", "zh_tr": "可以給我兩份的試用品嗎？" }
+      ]
+    },
+    {
+      "no": 6, "word": "minus", "kk": "[ˋmaɪnəs]",
+      "senses": [
+        { "pos": "prep.", "zh": "減", "en": "Eleven minus two leaves nine.", "zh_tr": "十一減二剩九。" },
+        { "pos": "n.", "zh": "減號；負號", "en": "In general, the minus sign seems worse than the plus sign on a school record.", "zh_tr": "大體而言，成績單上負號似乎比正號要來得差些。", "uncertain": true }
+      ]
+    },
+    {
+      "no": 7, "word": "plus", "kk": "[plʌs]",
+      "senses": [
+        { "pos": "prep.", "zh": "加", "en": "Six plus seven is thirteen.", "zh_tr": "六加七等於十三。" },
+        { "pos": "n.", "zh": "加號；正號", "en": "She mistook the plus sign as a minus sign and gave the wrong answer.", "zh_tr": "她把加號看成減號，所以給錯了答案。" }
+      ]
+    },
+    {
+      "no": 8, "word": "times", "kk": "[taɪmz]",
+      "senses": [
+        { "pos": "prep.", "zh": "乘", "en": "Three times four is twelve.", "zh_tr": "三乘四等於十二。" }
+      ],
+      "notes": [ "乘法的另一種說法：Three multiplied by four is twelve." ]
+    }
+  ],
+  "exercises": {
+    "answer_source": "答案已依課本解答頁核對（2026-07-12）",
+    "reading": {
+      "title": "Reading Comprehension",
+      "dialogue": [
+        { "speaker": "", "text": "NO. 002258952" },
+        { "speaker": "", "text": "Lottery Result" },
+        { "speaker": "", "text": "5, 7, 10, 25, 38, 49" },
+        { "speaker": "", "text": "Special number 31" }
+      ],
+      "note": "3 out of 6 六個數字中 3 個；even 偶數的",
+      "questions": [
+        {
+          "q": "If you got 3 out of 6, which might be your numbers?",
+          "options": [
+            "5, 7, 11, 26, 37, 48.",
+            "6, 8, 10, 25, 38, 49.",
+            "9, 10, 11, 25, 38, 45.",
+            "1, 2, 3, 11, 12, 13."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many even numbers are there in the lottery result?",
+          "options": [ "2.", "4.", "5.", "6." ],
+          "answer": 0
+        },
+        {
+          "q": "How many numbers in the lottery result are bigger than forty?",
+          "options": [ "1.", "2.", "3.", "4." ],
+          "answer": 0
+        },
+        {
+          "q": "How many numbers in the lottery result are smaller than thirty?",
+          "options": [ "2.", "3.", "4.", "5." ],
+          "answer": 2
+        }
+      ]
+    },
+    "cloze": {
+      "title": "Cloze",
+      "passage": [
+        "Do you know why we use __1__ as the basis for our numbers? Maybe you have never thought about this question. It's said that ancient people began to use their ten fingers to __2__. That's why it's so natural for us to use the system that is based on the number ten. After we count from one to ten, we all learn to increase the number to __3__. Then twenty increases to __4__, and one hundred to one hundred and one.",
+        "However, more and more people are bad at counting now. They even don't know how to use some simple __5__, subtraction, multiplication, and __6__. Since they get used __7__ numbers up with a calculator and a computer, they are not able to use some simple __8__ skills in their heads. It seems that technology has both a positive and a negative influence on our lives. On the positive side, it helps us finish the work efficiently. On the other hand, it also makes us lazy to use our own __9__ to count."
+      ],
+      "note": "calculator 計算機；negative 負面的；technology 科技；efficiently 有效率地；positive 正面的",
+      "questions": [
+        { "q": "第 1 格", "options": [ "twenty", "ten", "twelve", "sixty" ], "answer": 1 },
+        { "q": "第 2 格", "options": [ "count", "write", "read", "speak" ], "answer": 0 },
+        { "q": "第 3 格", "options": [ "twelve", "thirteen", "seven", "eleven" ], "answer": 3 },
+        { "q": "第 4 格", "options": [ "eleven", "eight", "twenty-one", "nineteen" ], "answer": 2 },
+        { "q": "第 5 格", "options": [ "election", "addition", "transportation", "nation" ], "answer": 1 },
+        { "q": "第 6 格", "options": [ "division", "separation", "attention", "motion" ], "answer": 0 },
+        { "q": "第 7 格", "options": [ "to add", "to adding", "to added", "to be added" ], "answer": 1 },
+        { "q": "第 8 格", "options": [ "chemistry", "biology", "history", "math" ], "answer": 3 },
+        { "q": "第 9 格", "options": [ "money", "numbers", "abilities", "teams" ], "answer": 2 }
+      ]
+    }
+  }
+}

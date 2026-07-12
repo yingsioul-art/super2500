@@ -1,0 +1,416 @@
+{
+  "unit": 21,
+  "topic_zh": "法律",
+  "topic_en": "Law",
+  "book": "國中英語超強字彙 Super 2500",
+  "track": { "basic": "曲目 042", "advanced": "曲目 043" },
+  "basic": [
+    {
+      "no": 1, "word": "attack", "kk": "[əˋtæk]",
+      "senses": [
+        { "pos": "n.", "zh": "攻擊", "en": "There have been many attacks against this area recently.", "zh_tr": "這個地區最近受到很多的攻擊。" },
+        { "pos": "v.", "zh": "抨擊", "en": "The government officer was attacked by the public for bribery and corruption.", "zh_tr": "這位政府官員因賄賂和貪汙被大眾抨擊。" }
+      ]
+    },
+    {
+      "no": 2, "word": "power", "kk": "[ˋpaʊɚ]",
+      "senses": [
+        { "pos": "n.", "zh": "權力", "en": "Who has the power to make the decision?", "zh_tr": "誰有權力來做決定？" },
+        { "pos": "n.", "zh": "政權", "en": "Which party do you think is better in power?", "zh_tr": "你認為哪一個黨執政比較好？" }
+      ],
+      "phrases": [ { "phrase": "a power cut", "zh": "停電", "example": "I bought a flashlight in case there is a power cut." } ]
+    },
+    {
+      "no": 3, "word": "right", "kk": "[raɪt]",
+      "senses": [
+        { "pos": "n.", "zh": "權利", "en": "Women have fought hard for equal rights.", "zh_tr": "女人為平等的權利奮鬥。" }
+      ]
+    }
+  ],
+  "advanced": [
+    {
+      "no": 1, "word": "bomb", "kk": "[bɑm]",
+      "senses": [
+        { "pos": "n.", "zh": "炸彈", "en": "Someone told us that the criminal planted a bomb in the subway.", "zh_tr": "某人告訴我們有名罪犯在地鐵裡放了一顆炸彈。" }
+      ]
+    },
+    {
+      "no": 2, "word": "contract", "kk": "[ˋkɑntrækt]",
+      "senses": [
+        { "pos": "n.", "zh": "契約；合同", "en": "Our company has made a contract with that clothing shop to purchase 200 jackets next week.", "zh_tr": "我們公司已和那家服飾店簽一份契約，並於下個禮拜購買兩百件夾克。" }
+      ]
+    },
+    {
+      "no": 3, "word": "crime", "kk": "[kraɪm]",
+      "senses": [
+        { "pos": "n.", "zh": "犯罪；丟臉事", "en": "He committed several crimes.", "zh_tr": "他犯下數條罪狀。" }
+      ]
+    },
+    {
+      "no": 4, "word": "crisis", "kk": "[ˋkraɪsɪs]",
+      "senses": [
+        { "pos": "n.", "zh": "危機", "en": "Let's work together to pass this crisis.", "zh_tr": "咱們一起努力度過這危機。" }
+      ]
+    },
+    {
+      "no": 5, "word": "democracy", "kk": "[dɪˋmɑkrəsɪ]",
+      "senses": [
+        { "pos": "n.", "zh": "民主（國家）", "en": "Free speech is allowed in a true democracy.", "zh_tr": "真正的民主國家可以允許言論自由。" }
+      ]
+    },
+    {
+      "no": 6, "word": "democratic", "kk": "[ˌdɛməˋkrætɪk]",
+      "senses": [
+        { "pos": "adj.", "zh": "民主的；大眾的", "en": "The USA is a democratic country and Taiwan is as well.", "zh_tr": "美國是個民主國家，臺灣亦同。" }
+      ]
+    },
+    {
+      "no": 7, "word": "document", "kk": "[ˋdɑkjəmənt]",
+      "senses": [
+        { "pos": "n.", "zh": "公文；文件", "en": "The lawyer asked to see all the legal documents about the sale of that building.", "zh_tr": "這位律師要求看有關販售那棟建築物的所有法律文件。" }
+      ]
+    },
+    {
+      "no": 8, "word": "duty", "kk": "[ˋdjutɪ]",
+      "senses": [
+        { "pos": "n.", "zh": "責任；義務", "en": "It is our duty to receive education until the age of 18.", "zh_tr": "受教育直到十八歲是我們的義務。" },
+        { "pos": "n.", "zh": "稅", "en": "Would you please help me buy some cosmetics at the duty-free shops in the airport?", "zh_tr": "可否請你幫我在機場的免稅商店買些化妝品？" }
+      ],
+      "phrases": [ { "phrase": "on duty", "zh": "值班；上班", "example": "He looks completely different when he is on duty." } ]
+    },
+    {
+      "no": 9, "word": "effective", "kk": "[ɪˋfɛktɪv]",
+      "senses": [
+        { "pos": "adj.", "zh": "有效的；生效的", "en": "Do you know when the new system will be effective?", "zh_tr": "你知道新制度何時生效嗎？" },
+        { "pos": "adj.", "zh": "效果好的", "en": "The bald man tries to find an effective treatment for his hair loss.", "zh_tr": "這個禿頭的男子試著尋找治療掉髮的有效辦法。" }
+      ]
+    },
+    {
+      "no": 10, "word": "elect", "kk": "[ɪˋlɛkt]",
+      "senses": [
+        { "pos": "v.", "zh": "選舉", "en": "He was just elected to be our class leader this morning.", "zh_tr": "今天早上他才剛獲選為我們班的班長。" }
+      ]
+    },
+    {
+      "no": 11, "word": "election", "kk": "[ɪˋlɛkʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "選舉；當選", "en": "This mayor promised to regenerate this city before the election.", "zh_tr": "這市長在選舉前承諾要重新活化這城市。" }
+      ]
+    },
+    {
+      "no": 12, "word": "equal", "kk": "[ˋikwəl]",
+      "senses": [
+        { "pos": "adj.", "zh": "相當的", "en": "All men are born equal.", "zh_tr": "人生而平等。" },
+        { "pos": "adj.", "zh": "勝任的", "en": "I am equal to this tough job.", "zh_tr": "我能勝任這困難的工作。" }
+      ]
+    },
+    {
+      "no": 13, "word": "form", "kk": "[fɔrm]",
+      "senses": [
+        { "pos": "n.", "zh": "制度", "en": "We learn different forms of government in the history class.", "zh_tr": "我們在歷史課裡學到不同的政府制度。" },
+        { "pos": "n.", "zh": "表格", "en": "Please fill in/out the form.", "zh_tr": "請填表格。" },
+        { "pos": "v.", "zh": "形成", "en": "The workers formed themselves into a union.", "zh_tr": "工人們自己組成工會。" }
+      ]
+    },
+    {
+      "no": 14, "word": "freedom", "kk": "[ˋfridəm]",
+      "senses": [
+        { "pos": "n.", "zh": "自由", "en": "These brave people are fighting for freedom.", "zh_tr": "這些勇敢的人們正在為自由而戰。" }
+      ]
+    },
+    {
+      "no": 15, "word": "government", "kk": "[ˋgʌvɚnmənt]",
+      "senses": [
+        { "pos": "n.", "zh": "政府；體制", "en": "He is looking for a position in the local government.", "zh_tr": "他正在尋找在地方政府的工作職位。" }
+      ]
+    },
+    {
+      "no": 16, "word": "gun", "kk": "[gʌn]",
+      "senses": [
+        { "pos": "n.", "zh": "槍", "en": "The police officers were taught how to shoot a gun in their training.", "zh_tr": "警察們在受訓時被教導如何射擊。" }
+      ]
+    },
+    {
+      "no": 17, "word": "image", "kk": "[ˋɪmɪdʒ]",
+      "senses": [
+        { "pos": "n.", "zh": "形象", "en": "If the party wants to win the next election, it should improve its image.", "zh_tr": "假如這個黨派想在下次選舉中獲勝，它應該改善其形象。" },
+        { "pos": "n.", "zh": "影像；概念", "en": "She had a clear image of what she dreamed last night.", "zh_tr": "她對於昨晚夢到什麼有清楚的影像。" }
+      ]
+    },
+    {
+      "no": 18, "word": "law", "kk": "[lɔ]",
+      "senses": [
+        { "pos": "n.", "zh": "法律", "en": "It's against the law for teachers to hit students.", "zh_tr": "老師打學生是違法的。" }
+      ],
+      "derived": [ { "word": "lawyer", "pos": "n.", "zh": "律師" } ]
+    },
+    {
+      "no": 19, "word": "lawful", "kk": "[ˋlɔfəl]",
+      "senses": [
+        { "pos": "adj.", "zh": "合法的", "en": "It is not lawful to park in front of the hydrant.", "zh_tr": "在消防栓前停車是不合法的。" }
+      ]
+    },
+    {
+      "no": 20, "word": "legal", "kk": "[ˋligl]",
+      "senses": [
+        { "pos": "adj.", "zh": "合法的", "en": "Speeding is not legal.", "zh_tr": "超速是不合法的。" },
+        { "pos": "adj.", "zh": "法律上的", "en": "He decided to take legal actions.", "zh_tr": "他決定要採取法律行動。" }
+      ]
+    },
+    {
+      "no": 21, "word": "organization", "kk": "[ˌɔrgənəˋzeʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "組織；團體", "en": "They set up a non-profit organization to help the poor.", "zh_tr": "他們建立一個非營利組織來幫助窮人。" }
+      ]
+    },
+    {
+      "no": 22, "word": "organize", "kk": "[ˋɔrgəˌnaɪz]",
+      "senses": [
+        { "pos": "v.", "zh": "組成；組織", "en": "The government hoped that he could organize the taxi drivers into a union.", "zh_tr": "政府希望他能替計程車司機組成一個工會。" }
+      ]
+    },
+    {
+      "no": 23, "word": "policy", "kk": "[ˋpɑləsɪ]",
+      "senses": [
+        { "pos": "n.", "zh": "方針；政策", "en": "Honesty is the best policy.", "zh_tr": "誠實為上策。" }
+      ]
+    },
+    {
+      "no": 24, "word": "pollute", "kk": "[pəˋlut]",
+      "senses": [
+        { "pos": "v.", "zh": "汙染", "en": "Our government should find some ways to prevent people from polluting the environment.", "zh_tr": "我們的政府應該找到防止人們汙染環境的方法。" }
+      ]
+    },
+    {
+      "no": 25, "word": "pollution", "kk": "[pəˋluʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "汙染", "en": "Water, air, and trash pollutions are serious environmental issues in Taiwan.", "zh_tr": "水、空氣和垃圾汙染是臺灣嚴重的環境議題。" }
+      ]
+    },
+    {
+      "no": 26, "word": "population", "kk": "[ˌpɑpjəˋleʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "人口", "en": "This country has a population of less than 10 million.", "zh_tr": "這國家人口少於一千萬。" }
+      ]
+    },
+    {
+      "no": 27, "word": "powerful", "kk": "[ˋpaʊɚfəl]",
+      "senses": [
+        { "pos": "adj.", "zh": "強而有力的", "en": "The officer has a powerful position in the government.", "zh_tr": "這位官員在政府有著強而有力的地位。" }
+      ]
+    },
+    {
+      "no": 28, "word": "prison", "kk": "[ˋprɪzn]",
+      "senses": [
+        { "pos": "n.", "zh": "監獄", "en": "Do you think that prison is a cure for crime?", "zh_tr": "你覺得監獄解決得了犯罪問題嗎？" }
+      ],
+      "derived": [ { "word": "prisoner", "pos": "n.", "zh": "囚犯" } ]
+    },
+    {
+      "no": 29, "word": "protect", "kk": "[prəˋtɛkt]",
+      "senses": [
+        { "pos": "v.", "zh": "保護；防護", "en": "They built the wall to protect the country against attack.", "zh_tr": "他們建造城牆以防止敵人攻擊。" }
+      ]
+    },
+    {
+      "no": 30, "word": "protection", "kk": "[prəˋtɛkʃən]",
+      "senses": [
+        { "pos": "n.", "zh": "保護", "en": "After the severe violence from her husband, the woman was offered police protection.", "zh_tr": "這個女人被老公嚴重家暴後，警方對她提供保護。" }
+      ]
+    },
+    {
+      "no": 31, "word": "respondent", "kk": "[rɪˋspɑndənt]",
+      "senses": [
+        { "pos": "n.", "zh": "被告", "en": "She stated that she had never seen the respondent.", "zh_tr": "她陳述她從未見過被告。" },
+        { "pos": "n.", "zh": "答卷者", "en": "Sixty percent of the respondents said that they didn't like the show.", "zh_tr": "60% 的調查對象表示他們不喜歡那個表演。" }
+      ]
+    },
+    {
+      "no": 32, "word": "shoot", "kk": "[ʃut]",
+      "senses": [
+        { "pos": "v.", "zh": "射中；發射", "en": "Don't shoot unless you are sure they are the enemy.", "zh_tr": "別開槍，除非你確認他們是敵人。" }
+      ]
+    },
+    {
+      "no": 33, "word": "shot", "kk": "[ʃɑt]",
+      "senses": [
+        { "pos": "n.", "zh": "射擊；投籃", "en": "You made a really good shot in the game.", "zh_tr": "比賽中，你的射籃真是神準。" },
+        { "pos": "n.", "zh": "嘗試", "en": "Go ahead! Give it another shot.", "zh_tr": "去吧！再試一次。" }
+      ]
+    },
+    {
+      "no": 34, "word": "society", "kk": "[səˋsaɪətɪ]",
+      "senses": [
+        { "pos": "n.", "zh": "社會", "en": "This act will be a danger to our society.", "zh_tr": "這法令將對我們的社會造成傷害。" },
+        { "pos": "n.", "zh": "協會；群集", "en": "They formed a small movie society.", "zh_tr": "他們組成一個小型電影協會。" }
+      ]
+    },
+    {
+      "no": 35, "word": "system", "kk": "[ˋsɪstəm]",
+      "senses": [
+        { "pos": "n.", "zh": "系統", "en": "The legal system operates very differently in the USA and Britain.", "zh_tr": "美國及英國的法律系統運作方式極為不同。" },
+        { "pos": "n.", "zh": "制度", "en": "The present system of retirement needs improving.", "zh_tr": "現行的退休制度需要改進。" }
+      ],
+      "derived": [ { "word": "systematic", "pos": "adj.", "zh": "有條理的", "example": "The way he works is very systematic." } ]
+    },
+    {
+      "no": 36, "word": "trial", "kk": "[ˋtraɪəl]",
+      "senses": [
+        { "pos": "n.", "zh": "審判；審問", "en": "He had a fair trial, and the jury found him guilty.", "zh_tr": "歷經公平審判，陪審團判定他有罪。" },
+        { "pos": "n.", "zh": "考驗；嘗試", "en": "They are doing clinical trials on the new drug.", "zh_tr": "他們正在為新藥做臨床實驗。" }
+      ],
+      "phrases": [ { "phrase": "trial and error", "zh": "不斷練習；反覆嘗試", "example": "She learned to dance by trial and error." } ]
+    },
+    {
+      "no": 37, "word": "vote", "kk": "[vot]",
+      "senses": [
+        { "pos": "v.", "zh": "選舉", "en": "My sister is too young to vote in this national election.", "zh_tr": "我妹妹年紀太小而不能在這次國家選舉中投票。" },
+        { "pos": "n.", "zh": "投票；選票", "en": "This matter will be decided by vote.", "zh_tr": "此事將投票表決。" }
+      ],
+      "derived": [ { "word": "voter", "pos": "n.", "zh": "投票者" } ]
+    },
+    {
+      "no": 38, "word": "war", "kk": "[wɔr]",
+      "senses": [
+        { "pos": "n.", "zh": "戰爭", "en": "Thousands of people were killed in the war.", "zh_tr": "數以千計的人在戰爭中被殺。" }
+      ]
+    },
+    {
+      "no": 39, "word": "weapon", "kk": "[ˋwɛpən]",
+      "senses": [
+        { "pos": "n.", "zh": "武器；利器", "en": "The suspects were dragged from the car and searched for weapons.", "zh_tr": "嫌疑犯們被拖出車外，並且被搜查武器。" }
+      ]
+    }
+  ],
+  "exercises": {
+    "answer_source": "答案已依課本解答頁核對（2026-07-12）",
+    "reading": {
+      "title": "Reading Comprehension",
+      "dialogue": [
+        { "speaker": "", "text": "What is a good government? Many people think it should be a democratic system." },
+        { "speaker": "", "text": "Through election, we can vote for the right people to make our society better." },
+        { "speaker": "", "text": "The government officials should never take bribes." },
+        { "speaker": "", "text": "Good governments allow the freedom of speech." },
+        { "speaker": "", "text": "We can complain about the policies because no government is perfect." },
+        { "speaker": "", "text": "It takes time to improve to be a better country." },
+        { "speaker": "", "text": "A good government should be very powerful, effective, and peaceful." },
+        { "speaker": "", "text": "It can protect the country from attacks by enemies, but it never starts the war." },
+        { "speaker": "", "text": "People are willing to follow rules as long as they are good for the people." },
+        { "speaker": "", "text": "The government should work hard to make sure that there is less and less pollution in the living environment." }
+      ],
+      "note": "bribe 賄賂",
+      "questions": [
+        {
+          "q": "What is the right thing for a good government?",
+          "options": [
+            "Government officials don't have to follow the rules.",
+            "To attack other rich countries.",
+            "Never start a war.",
+            "Freedom of speech is not allowed."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What's the definition of \"complain\"?",
+          "options": [
+            "Very happy, and can not stop laughing.",
+            "Not satisfied, and say something bad about it.",
+            "Say something in a low voice.",
+            "A kind of pollution."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which of the following adjectives is NOT suitable to describe a good government?",
+          "options": [ "Powerful.", "Democratic.", "Peaceful.", "Polluted." ],
+          "answer": 3
+        }
+      ]
+    },
+    "mc": {
+      "title": "Multiple Choice",
+      "questions": [
+        {
+          "q": "It's our ________ to follow the rules and be good citizens.",
+          "options": [ "freedom", "duty", "policy", "gift" ],
+          "answer": 1
+        },
+        {
+          "q": "Women try to ask for ________ pay for the same work.",
+          "options": [ "legal", "even", "equal", "effective" ],
+          "answer": 2
+        },
+        {
+          "q": "The earthquake last night was a big ________ for the people in Nantou.",
+          "options": [ "crisis", "gift", "freedom", "policy" ],
+          "answer": 0
+        },
+        {
+          "q": "The government of Taiwan is ________.",
+          "options": [ "right", "democratic", "polluted", "impossible" ],
+          "answer": 1
+        },
+        {
+          "q": "This ________ donates money to help the children who don't have parents. (donate 捐獻)",
+          "options": [ "trial", "organization", "rule", "voter" ],
+          "answer": 1
+        },
+        {
+          "q": "The player is good at making ________ in the basketball game.",
+          "options": [ "times", "sports", "grades", "shots" ],
+          "answer": 3
+        },
+        {
+          "q": "The ________ are going to elect a new president next year.",
+          "options": [ "voters", "lovers", "users", "speakers" ],
+          "answer": 0
+        },
+        {
+          "q": "Because of the bad weather, only forty-five percent of the ________ voted.",
+          "options": [ "government", "pollution", "protection", "population" ],
+          "answer": 3
+        },
+        {
+          "q": "We're going to ________ a new class leader for the new semester.",
+          "options": [ "examine", "elect", "arrest", "attack" ],
+          "answer": 1
+        },
+        {
+          "q": "The lawyer was not satisfied with the result of the ________.",
+          "options": [ "weapon", "war", "trial", "duty" ],
+          "answer": 2
+        },
+        {
+          "q": "We don't agree with the new ________ about education.",
+          "options": [ "document", "crime", "policy", "contract" ],
+          "answer": 2
+        },
+        {
+          "q": "Stealing is against the ________.",
+          "options": [ "contract", "election", "duty", "law" ],
+          "answer": 3
+        },
+        {
+          "q": "Our shop made a ________ with another store to buy fifty bags of coffee beans.",
+          "options": [ "prison", "contract", "form", "policy" ],
+          "answer": 1
+        },
+        {
+          "q": "Stop making ________! We only have one earth.",
+          "options": [ "pollution", "election", "protection", "organization" ],
+          "answer": 0
+        },
+        {
+          "q": "This thick coat can give great ________ against the cold.",
+          "options": [ "population", "weapon", "protection", "system" ],
+          "answer": 2
+        },
+        {
+          "q": "The government seems to have a bad ________ because many people are unhappy.",
+          "options": [ "crime", "image", "bomb", "shot" ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}
