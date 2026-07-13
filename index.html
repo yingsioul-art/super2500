@@ -3,56 +3,170 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Super 2500 分步驟學習｜章節選擇</title>
+<title>Super 2500 我的學習規劃</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;background:#f7f5ef;color:#2d3436;font-size:18px;line-height:1.65}
-header{background:linear-gradient(135deg,#2f7d6d,#3a9683);color:#fff;padding:26px 16px 20px;text-align:center}
-header h1{font-size:1.5rem;letter-spacing:.5px}
+header{background:linear-gradient(135deg,#2f7d6d,#3a9683);color:#fff;padding:24px 16px 18px;text-align:center}
+header h1{font-size:1.45rem;letter-spacing:.5px}
 header .sub{font-size:.9rem;opacity:.85;margin-top:4px}
-main{max-width:640px;margin:0 auto;padding:18px 14px 60px}
-.unit-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e5e0d5;border-radius:16px;padding:18px;margin-bottom:14px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+main{max-width:640px;margin:0 auto;padding:16px 14px 60px}
+.dash{background:#fff;border:1px solid #e5e0d5;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.dash h2{font-size:1.1rem;margin-bottom:10px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:#f3f7f5;border-radius:12px;padding:10px 6px;text-align:center}
+.tile .v{font-size:1.35rem;font-weight:800;color:#2f7d6d}
+.tile .k{font-size:.78rem;color:#6b7280}
+.allbar{margin-top:12px}
+.allbar .lbl{display:flex;justify-content:space-between;font-size:.85rem;color:#6b7280;margin-bottom:4px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:#e8e6df}
+.bar .fam{background:#3a9683}.bar .unfam{background:#e8913a}
+.legend{font-size:.78rem;color:#6b7280;margin-top:4px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 3px 0 10px;vertical-align:baseline}
+.legend i.fam{background:#3a9683}.legend i.unfam{background:#e8913a}.legend i.un{background:#e8e6df}
+.unit-card{display:block;background:#fff;border:1px solid #e5e0d5;border-radius:16px;padding:16px;margin-bottom:14px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.04)}
 .unit-card:active{background:#e3f2ee}
-.unit-card .num{background:#e3f2ee;color:#2f7d6d;font-weight:800;border-radius:12px;padding:10px 14px;font-size:1.05rem;white-space:nowrap}
-.unit-card .t{font-size:1.15rem;font-weight:700}
-.unit-card .en{font-weight:400;color:#6b7280;font-size:.95rem}
-.unit-card .d{font-size:.85rem;color:#6b7280}
-.unit-card .arrow{color:#6b7280;font-size:1.4rem}
+.uc-top{display:flex;align-items:center;gap:12px}
+.unit-card .num{background:#e3f2ee;color:#2f7d6d;font-weight:800;border-radius:12px;padding:8px 12px;font-size:1rem;white-space:nowrap}
+.unit-card .t{font-size:1.12rem;font-weight:700}
+.unit-card .en{font-weight:400;color:#6b7280;font-size:.92rem}
+.unit-card .d{font-size:.82rem;color:#6b7280}
+.unit-card .arrow{color:#6b7280;font-size:1.4rem;margin-left:auto}
+.prog{margin-top:10px;border-top:1px dashed #e5e0d5;padding-top:10px;font-size:.86rem}
+.prog .bar{height:10px;border-radius:5px;margin:4px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{border-radius:999px;padding:2px 10px;font-size:.8rem;background:#f3f7f5;color:#2f7d6d;font-weight:700}
+.chip.today-done{background:#e3f2ee}
+.chip.today-part{background:#fdf3e7;color:#b96a12}
+.chip.today-no{background:#f0efe9;color:#6b7280;font-weight:400}
+.chip.rev{background:#fdecec;color:#c0392b}
+.chip.noplan{background:#f0efe9;color:#6b7280;font-weight:400}
+.muted{color:#6b7280}
 .note{text-align:center;color:#6b7280;font-size:.88rem;margin-top:18px}
 </style>
 </head>
 <body>
 <header>
   <h1>📖 國中英語超強字彙 Super 2500</h1>
-  <div class="sub">分步驟學習 · 選一個章節開始</div>
+  <div class="sub">我的學習規劃 · 進度自動記憶，選一個章節繼續</div>
 </header>
 <main>
+  <div class="dash">
+    <h2>📊 每日進度儀表板 <span class="muted" id="todayLbl" style="font-size:.85rem;font-weight:400"></span></h2>
+    <div class="tiles">
+      <div class="tile"><div class="v" id="tToday">0</div><div class="k">今天練過的單元</div></div>
+      <div class="tile"><div class="v" id="tDone">0</div><div class="k">今天完成當日份</div></div>
+      <div class="tile"><div class="v" id="tStreak">0</div><div class="k">連續學習天數</div></div>
+    </div>
+    <div class="allbar">
+      <div class="lbl"><span>全站熟練度</span><span id="allPct">0%</span></div>
+      <div class="bar" id="allBar"></div>
+      <div class="legend">■ 各單元卡片下方也有一樣的進度條：<i class="fam"></i>熟悉 <i class="unfam"></i>不熟悉 <i class="un"></i>未分類</div>
+    </div>
+  </div>
   <a class="unit-card" href="unit15/">
-    <span class="num">Unit 15</span>
-    <span style="flex:1"><span class="t">數字 <span class="en">Numbers</span></span><br>
-    <span class="d">基礎 16 字＋進階 8 字 · Try It! 13 題</span></span>
-    <span class="arrow">›</span>
+    <div class="uc-top">
+      <span class="num">Unit 15</span>
+      <span><span class="t">數字 <span class="en">Numbers</span></span><br>
+      <span class="d">基礎 16 字＋進階 8 字 · Try It! 13 題</span></span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="prog" id="prog15"></div>
   </a>
   <a class="unit-card" href="unit17/">
-    <span class="num">Unit 17</span>
-    <span style="flex:1"><span class="t">金錢 <span class="en">Money</span></span><br>
-    <span class="d">基礎 17 字＋進階 12 字 · Try It! 21 題</span></span>
-    <span class="arrow">›</span>
+    <div class="uc-top">
+      <span class="num">Unit 17</span>
+      <span><span class="t">金錢 <span class="en">Money</span></span><br>
+      <span class="d">基礎 17 字＋進階 12 字 · Try It! 21 題</span></span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="prog" id="prog17"></div>
   </a>
   <a class="unit-card" href="unit21/">
-    <span class="num">Unit 21</span>
-    <span style="flex:1"><span class="t">法律 <span class="en">Law</span></span><br>
-    <span class="d">基礎 3 字＋進階 39 字 · Try It! 19 題</span></span>
-    <span class="arrow">›</span>
+    <div class="uc-top">
+      <span class="num">Unit 21</span>
+      <span><span class="t">法律 <span class="en">Law</span></span><br>
+      <span class="d">基礎 3 字＋進階 39 字 · Try It! 19 題</span></span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="prog" id="prog21"></div>
   </a>
   <a class="unit-card" href="unit23/">
-    <span class="num">Unit 23</span>
-    <span style="flex:1"><span class="t">地理、天氣、自然界 <span class="en">Geography, Weather & Nature</span></span><br>
-    <span class="d">基礎 47 字＋進階 43 字 · Try It! 21 題</span></span>
-    <span class="arrow">›</span>
+    <div class="uc-top">
+      <span class="num">Unit 23</span>
+      <span><span class="t">地理、天氣、自然界 <span class="en">Geography, Weather & Nature</span></span><br>
+      <span class="d">基礎 47 字＋進階 43 字 · Try It! 21 題</span></span>
+      <span class="arrow">›</span>
+    </div>
+    <div class="prog" id="prog23"></div>
   </a>
 
-  <div class="note">每個章節的進度分開自動儲存，隨時可以換章節 🙂<br>🎤 口說辨識請用 Chrome 開啟</div>
+  <div class="note">每個章節的進度分開自動儲存（同一台裝置、同一個瀏覽器）🙂<br>🎤 口說辨識請用 Chrome 開啟</div>
 </main>
+<script>
+const UNITS = [{"n": 15, "topic_zh": "數字", "topic_en": "Numbers", "nb": 16, "na": 8, "nq": 13}, {"n": 17, "topic_zh": "金錢", "topic_en": "Money", "nb": 17, "na": 12, "nq": 21}, {"n": 21, "topic_zh": "法律", "topic_en": "Law", "nb": 3, "na": 39, "nq": 19}, {"n": 23, "topic_zh": "地理、天氣、自然界", "topic_en": "Geography, Weather & Nature", "nb": 47, "na": 43, "nq": 21}];
+function today(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function readUnit(n){ try{ return JSON.parse(localStorage.getItem('super2500_unit'+n+'_v1')); }catch(e){ return null; } }
+function bar(fam, unfam, un){
+  const tot = fam+unfam+un || 1;
+  return '<div class="bar"><span class="fam" style="width:'+(fam/tot*100)+'%"></span><span class="unfam" style="width:'+(unfam/tot*100)+'%"></span></div>';
+}
+function render(){
+  const T = today();
+  document.getElementById('todayLbl').textContent = '｜'+T+'（'+'日一二三四五六'[new Date().getDay()]+'）';
+  let touched=0, doneToday=0, famAll=0, totAll=0;
+  const allDates = {};
+  UNITS.forEach(u=>{
+    const el = document.getElementById('prog'+u.n);
+    const S = readUnit(u.n);
+    const tot = u.nb + u.na; totAll += tot;
+    if(!S){ el.innerHTML = '<span class="chip noplan">尚未開始 — 點進去先做分類測驗 ›</span>'; return; }
+    Object.keys(S.log||{}).forEach(d=>allDates[d]=1);
+    const vals = Object.values(S.cls||{});
+    const fam = vals.filter(v=>v==='fam').length, unfam = vals.filter(v=>v==='unfam').length;
+    const un = Math.max(0, tot - fam - unfam);
+    famAll += fam;
+    let h = '<div class="lbl" style="display:flex;justify-content:space-between"><span>熟練度：熟 <b style="color:#2f7d6d">'+fam+'</b>｜不熟 <b style="color:#e8913a">'+unfam+'</b>｜未分類 '+un+'</span><span class="muted">'+Math.round(fam/tot*100)+'%</span></div>';
+    h += bar(fam, unfam, un);
+    const chips = [];
+    const todayTouched = !!(S.log && S.log[T]);
+    if(todayTouched) touched++;
+    if(S.plan){
+      const p = S.plan, doneN = p.done.filter(x=>x).length;
+      const dd = p.doneDates || {};
+      const finishedToday = Object.values(dd).indexOf(T) >= 0;
+      if(finishedToday) doneToday++;
+      Object.values(dd).forEach(d=>allDates[d]=1);
+      if(doneN >= p.days){ chips.push('<span class="chip today-done">🏆 '+p.days+' 天計畫全部完成</span>'); }
+      else{
+        chips.push('<span class="chip">📋 第 '+p.cur+' / '+p.days+' 天（已完成 '+doneN+' 天）</span>');
+        if(finishedToday) chips.push('<span class="chip today-done">✅ 今日份完成</span>');
+        else if(todayTouched) chips.push('<span class="chip today-part">🔸 今天練過，還沒完成當日份</span>');
+        else chips.push('<span class="chip today-no">⬜ 今天還沒練</span>');
+      }
+    }else{
+      chips.push('<span class="chip noplan">還沒建分天計畫 — 先分類再排計畫</span>');
+      if(todayTouched) chips.push('<span class="chip today-part">🔸 今天練過</span>');
+    }
+    if((S.review||[]).length) chips.push('<span class="chip rev">🔁 複習清單 '+S.review.length+' 字</span>');
+    h += '<div class="chips">'+chips.join('')+'</div>';
+    el.innerHTML = h;
+  });
+  document.getElementById('tToday').textContent = touched;
+  document.getElementById('tDone').textContent = doneToday;
+  // streak：從今天（或昨天）往回數連續有活動的日子
+  let streak = 0;
+  const d = new Date();
+  const fmt = x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+  if(!allDates[fmt(d)]) d.setDate(d.getDate()-1);
+  while(allDates[fmt(d)]){ streak++; d.setDate(d.getDate()-1); }
+  document.getElementById('tStreak').textContent = streak;
+  const pct = totAll? Math.round(famAll/totAll*100) : 0;
+  document.getElementById('allPct').textContent = pct+'%（熟 '+famAll+' / 共 '+totAll+' 字）';
+  document.getElementById('allBar').innerHTML = '<span class="fam" style="width:'+pct+'%"></span>';
+}
+render();
+window.addEventListener('pageshow', render);
+</script>
 </body>
 </html>
